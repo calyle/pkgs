@@ -5,7 +5,7 @@ tools,zellij,zellij,zellij-org,v0.46.2,release,main
 tools,wezterm,wezterm,wezterm,5bd1a6a,commit,main
 network,sing-box,sing-box,SagerNet,v1.14.11,release,main
 network,sing-geoip,sing-geoip,SagerNet,20261212,release,main
-network,sing-geosite,sing-geosite,SagerNet,20261220040742,release,main
+network,sing-geosite,sing-geosite,SagerNet,20261225104325,release,main
 zsh-users,zsh-completions,zsh-completions,zsh-users,496e684,commit,master
 lost,neofetch,neofetch,dylanaraps,ccd5d9f,commit,master
 tools,neohtop,neohtop,Abdenasser,v1.3.0,release,main
